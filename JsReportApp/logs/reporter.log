@@ -1,0 +1,59 @@
+2026-12-14T16:40:06.889Z - info: Initializing jsreport (version: 4.16.0, configuration file: jsreport.config.json, nodejs: 24.21.0)
+2026-12-14T16:40:06.892Z - info: Searching for available extensions in D:\Users\miguel\Proyectos\DAD - Desarrollo de interfaces\Js-reports\Proyecto-js-report\JsReportApp\
+2026-12-14T16:40:06.894Z - info: Extensions location cache not found, crawling directories
+2026-12-14T16:40:07.919Z - info: Found 35 extension(s)
+2026-12-14T16:40:08.105Z - info: Using extension base@4.1.0
+2026-12-14T16:40:08.108Z - info: Using extension child-templates@4.2.1
+2026-12-14T16:40:08.110Z - info: Using extension cli@4.2.5
+2026-12-14T16:40:08.114Z - info: Using extension components@4.1.2
+2026-12-14T16:40:08.118Z - info: Using extension data@4.2.0
+2026-12-14T16:40:08.121Z - info: Using extension express@4.3.7
+2026-12-14T16:40:08.504Z - info: Using extension freeze@4.1.0
+2026-12-14T16:40:08.506Z - info: Using extension fs-store@4.2.3
+2026-12-14T16:40:08.638Z - info: Using extension handlebars@4.1.2
+2026-12-14T16:40:08.642Z - info: Using extension import-export@4.1.6
+2026-12-14T16:40:08.655Z - info: Using extension jsrender@4.1.0
+2026-12-14T16:40:08.657Z - info: Using extension licensing@4.1.5
+2026-12-14T16:40:08.664Z - info: Using extension localization@4.1.0
+2026-12-14T16:40:08.667Z - info: Using extension npm@4.1.2
+2026-12-14T16:40:08.671Z - info: Using extension pdf-utils@4.6.0
+2026-12-14T16:40:08.675Z - info: Using extension reports@4.3.1
+2026-12-14T16:40:08.679Z - info: Using extension tags@4.1.0
+2026-12-14T16:40:08.682Z - info: Using extension text@4.1.0
+2026-12-14T16:40:08.684Z - info: Using extension version-control@4.2.5
+2026-12-14T16:40:08.696Z - info: Using extension assets@4.3.5
+2026-12-14T16:40:08.714Z - info: Using extension authorization@4.2.1
+2026-12-14T16:40:08.721Z - info: Using extension browser-client@4.2.1
+2026-12-14T16:40:08.726Z - info: Using extension chrome-pdf@4.5.2
+2026-12-14T16:40:08.734Z - info: Using extension docx@4.12.0
+2026-12-14T16:40:08.737Z - info: Using extension html-to-xlsx@4.4.5
+2026-12-14T16:40:08.979Z - info: html-to-xlsx detected chrome as available html engine
+2026-12-14T16:40:08.980Z - info: Using extension pptx@4.6.3
+2026-12-14T16:40:08.983Z - info: Using extension scheduling@4.2.1
+2026-12-14T16:40:09.021Z - info: Using extension scripts@4.3.1
+2026-12-14T16:40:09.024Z - info: Using extension static-pdf@4.2.0
+2026-12-14T16:40:09.026Z - info: Using extension studio@4.5.0
+2026-12-14T16:40:09.144Z - info: Using extension xlsx@4.9.0
+2026-12-14T16:40:09.147Z - info: Using extension public-templates@4.1.4
+2026-12-14T16:40:09.150Z - info: Using extension sample-template@4.1.1
+2026-12-14T16:40:09.153Z - info: Using extension studio-theme-dark@4.1.0
+2026-12-14T16:40:09.156Z - info: Code sandboxing is disabled, users can potentially penetrate the local system if you allow code from external users to be part of your reports
+2026-12-14T16:40:09.157Z - info: Using general timeout for rendering (reportTimeout: 60000)
+2026-12-14T16:40:09.157Z - info: Using fs provider for template store.
+2026-12-14T16:40:09.162Z - info: fs store is persisting using fs for D:\Users\miguel\Proyectos\DAD - Desarrollo de interfaces\Js-reports\Proyecto-js-report\JsReportApp\data
+2026-12-14T16:40:09.173Z - info: fs store is loading data
+2026-12-14T16:40:09.181Z - info: fs store is initialized successfully
+2026-12-14T16:40:09.191Z - info: Creating default express app.
+2026-12-14T16:40:09.219Z - info: jsreport server successfully started on http port: 5488
+2026-12-14T16:40:09.226Z - info: Verifying license key free
+2026-12-14T16:40:09.227Z - info: Using free license
+2026-12-14T16:40:09.240Z - info: pdf footers check started
+2026-12-14T16:40:09.241Z - info: pdf footers check finished without found problems
+2026-12-14T16:40:09.261Z - info: Migrating templates chrome settings (waitForNetworkIddle -> waitForNetworkIdle)
+2026-12-14T16:40:09.276Z - info: Migration successful
+2026-12-14T16:40:09.453Z - info: Initializing worker threads
+2026-12-14T16:40:09.693Z - info: 2 worker threads initialized in 240ms
+2026-12-14T16:40:09.694Z - info: Starting temp files cleanup with 180000ms threshold
+2026-12-14T16:40:09.694Z - info: reporter initialized
+2026-12-14T17:07:40.268Z - info: Closing jsreport instance
+2026-12-14T17:07:42.226Z - info: jsreport instance has been closed

@@ -1,0 +1,12 @@
+{
+    "shortid": "G3i2B3",
+    "name": "Invoice",
+    "creationDate": {
+        "$$date": 1797266409304
+    },
+    "modificationDate": {
+        "$$date": 1797266409304
+    },
+    "_id": "ITUDzRFnrzWrLc3j",
+    "$entitySet": "folders"
+}

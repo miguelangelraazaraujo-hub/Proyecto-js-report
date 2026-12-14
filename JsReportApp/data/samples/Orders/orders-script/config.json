@@ -1,0 +1,14 @@
+{
+    "shortid": "BJX1Jw82ce",
+    "name": "orders-script",
+    "inheritedReadPermissions": [],
+    "inheritedEditPermissions": [],
+    "creationDate": {
+        "$$date": 1797266409445
+    },
+    "modificationDate": {
+        "$$date": 1797266409445
+    },
+    "_id": "8d3RRHAW7jDWYtLh",
+    "$entitySet": "scripts"
+}
