@@ -84,6 +84,10 @@ public class SecurityConfig {
                         "/api/categories/**",
                         "/api/article-categories/**")
                 .hasRole("ADMIN")
+                .requestMatchers(
+                        HttpMethod.GET,
+                        "/api/reports/**")
+                .hasRole("ADMIN")
 
                 .anyRequest()
                 .authenticated()
